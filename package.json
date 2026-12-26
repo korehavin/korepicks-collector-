@@ -1,0 +1,9 @@
+{
+  "name": "korepicks-collector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Streams Kraken XBT/USD order flow and reports it to korepicks. Read-only: it places no orders.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node collector.js" }
+}
